@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8eee7">
+  <title>Cookie Atelier — A Little Christmas Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="background-decoration decoration-left">✳</div>
+  <div class="background-decoration decoration-right">✧</div>
+
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="brand-star">✳</span>
+      cookie atelier
+      <span class="brand-sub">♡</span>
+    </a>
+
+    <div class="edition">
+      <span class="edition-line"></span>
+      A LITTLE CHRISTMAS BAKERY
+      <span class="edition-line"></span>
+    </div>
+  </header>
+
+  <main class="page">
+
+    <!-- INTRO -->
+    <section class="intro">
+
+      <div class="intro-decoration">
+        <span>✧</span>
+        <span>❄</span>
+        <span>✧</span>
+      </div>
+
+      <p class="eyebrow">✦ THE MOST WONDERFUL TIME OF THE YEAR ✦</p>
+
+      <h1>
+        Let's make
+        <br>
+        <em>something sweet.</em>
+      </h1>
+
+      <p class="subtitle">
+        Un pequeño taller de galletas para celebrar la Navidad.
+        Decora, experimenta y comparte tu creación.
+      </p>
+
+      <div class="intro-divider">
+        <span></span>
+        <span>❧</span>
+        <span></span>
+      </div>
+
+    </section>
+
+    <!-- WORKSPACE -->
+    <section class="studio">
+
+      <!-- LEFT PANEL -->
+      <aside class="panel cookie-panel">
+
+        <div class="section-title">
+          <span class="number">01</span>
+
+          <div>
+            <h2>Tu galleta</h2>
+            <p>Elige tu favorita</p>
+          </div>
+        </div>
+
+        <div class="shape-grid" id="shapeChoices">
+
+          <button class="shape-choice active" data-shape="circle">
+            <img src="circle.png" alt="Galleta redonda">
+            <small>Redonda</small>
+          </button>
+
+          <button class="shape-choice" data-shape="heart">
+            <img src="heart.png" alt="Galleta de corazón">
+            <small>Corazón</small>
+          </button>
+
+          <button class="shape-choice" data-shape="star">
+            <img src="star.png" alt="Galleta de estrella">
+            <small>Estrella</small>
+          </button>
+
+          <button class="shape-choice" data-shape="gingerbread">
+            <img src="gingerbread.png" alt="Galleta de jengibre">
+            <small>Jengibre</small>
+          </button>
+
+          <button class="shape-choice" data-shape="snowman">
+            <img src="snowman.png" alt="Galleta de muñeco de nieve">
+            <small>Muñeco de nieve</small>
+          </button>
+
+          <button class="shape-choice" data-shape="tree">
+            <img src="tree.png" alt="Galleta de árbol">
+            <small>Arbolito</small>
+          </button>
+
+          <button class="shape-choice" data-shape="candy">
+            <img src="candy.png" alt="Galleta de caramelo">
+            <small>Caramelo</small>
+          </button>
+
+        </div>
+
+        <div class="control-divider">
+          <span>✦</span>
+        </div>
+
+        <!-- ICING -->
+        <div class="section-title compact">
+          <span class="number">02</span>
+
+          <div>
+            <h2>Glaseado</h2>
+            <p>Un poquito de color</p>
+          </div>
+        </div>
+
+        <div class="color-grid" id="colorChoices">
+
+          <button class="swatch active"
+            style="--swatch:#e9a8b6"
+            data-color="#e9a8b6"
+            aria-label="Rosa"></button>
+
+          <button class="swatch"
+            style="--swatch:#fffaf0"
+            data-color="#fffaf0"
+            aria-label="Blanco"></button>
+
+          <button class="swatch"
+            style="--swatch:#a9c9df"
+            data-color="#a9c9df"
+            aria-label="Azul hielo"></button>
+
+          <button class="swatch"
+            style="--swatch:#9caf91"
+            data-color="#9caf91"
+            aria-label="Verde salvia"></button>
+
+          <button class="swatch"
+            style="--swatch:#c7acd9"
+            data-color="#c7acd9"
+            aria-label="Lila"></button>
+
+          <button class="swatch"
+            style="--swatch:#b94f53"
+            data-color="#b94f53"
+            aria-label="Rojo cereza"></button>
+
+          <button class="swatch"
+            style="--swatch:#dfbd78"
+            data-color="#dfbd78"
+            aria-label="Dorado"></button>
+
+          <button class="swatch"
+            style="--swatch:#795746"
+            data-color="#795746"
+            aria-label="Chocolate"></button>
+
+        </div>
+
+        <label class="range-label" for="brushSize">
+          <span>Tamaño del glaseado</span>
+          <output id="brushValue">12 px</output>
+        </label>
+
+        <input id="brushSize" type="range" min="4" max="32" value="12">
+
+        <button class="custom-color" id="customColorButton">
+          <span>＋</span>
+          Elegir otro color
+          <input id="customColor" type="color"
+            value="#e9a8b6"
+            aria-label="Elegir color personalizado">
+        </button>
+
+        <div class="panel-footer">
+          MADE WITH A LITTLE MAGIC
+          <span>✧</span>
+        </div>
+
+      </aside>
+
+      <!-- CENTER CANVAS -->
+      <section class="canvas-panel">
+
+        <div class="canvas-heading">
+
+          <div class="workspace-label">
+            <span class="live-dot"></span>
+            TU MESA DE TRABAJO
+          </div>
+
+          <span class="canvas-hint">
+            Take your time ♡
+          </span>
+
+        </div>
+
+        <div class="canvas-wrap">
+
+          <div class="canvas-sparkle sparkle-a">✧</div>
+          <div class="canvas-sparkle sparkle-b">✦</div>
+          <div class="canvas-sparkle sparkle-c">❄</div>
+          <div class="canvas-sparkle sparkle-d">✧</div>
+
+          <canvas
+            id="cookieCanvas"
+            width="700"
+            height="700"
+            aria-label="Lienzo para decorar la galleta">
+          </canvas>
+
+        </div>
+
+        <div class="canvas-actions">
+
+          <button class="utility-button" id="undoButton" title="Deshacer">
+            ↶ <span>Deshacer</span>
+          </button>
+
+          <button class="utility-button" id="clearButton" title="Limpiar">
+            <span>Limpiar</span>
+          </button>
+
+          <button class="save-button" id="saveButton">
+            Guardar creación
+            <span>↓</span>
+          </button>
+
+        </div>
+
+        <p class="tip" id="tipText">
+          Elige un color y deja que la inspiración haga lo suyo.
+        </p>
+
+        <div class="canvas-bottom-decoration">
+          <span>❧</span>
+          <span>A LITTLE PIECE OF CHRISTMAS</span>
+          <span>❧</span>
+        </div>
+
+      </section>
+
+      <!-- RIGHT PANEL: COZY BAKERY NOTES -->
+      <aside class="panel decor-panel cozy-panel">
+        <div class="section-title">
+          <span class="number">03</span>
+          <div>
+            <h2>Un momento dulce</h2>
+            <p>Consejitos de la casa</p>
+          </div>
+        </div>
+
+        <div class="cozy-note">
+          <span class="note-ornament">❧</span>
+          <p class="note-kicker">RECIÉN SALIDAS DEL HORNO</p>
+          <p>Prepara algo calientito, pon tu música navideña favorita y decora sin prisa.</p>
+        </div>
+
+        <div class="decoration-label">PEQUEÑOS CONSEJOS</div>
+        <div class="cozy-tips">
+          <div class="cozy-tip">
+            <span class="tip-number">01</span>
+            <div><strong>Empieza suave</strong><p>Haz trazos finitos para los primeros detalles.</p></div>
+          </div>
+          <div class="cozy-tip">
+            <span class="tip-number">02</span>
+            <div><strong>Combina tus colores</strong><p>Prueba crema, canela, verde pino y rojo cereza.</p></div>
+          </div>
+          <div class="cozy-tip">
+            <span class="tip-number">03</span>
+            <div><strong>Déjala a tu estilo</strong><p>No tiene que ser perfecta para ser especial.</p></div>
+          </div>
+        </div>
+
+        <div class="cozy-footer-note">A WARM LITTLE CHRISTMAS ♡</div>
+      </aside>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+      <div class="footer-decoration">✧</div>
+
+      <div class="footer-main">
+        <span>BY SARA=MAR</span>
+        <span class="footer-heart">♡</span>
+        <span>MADE FOR THE MILIASTRA COMMUNITY</span>
+      </div>
+
+      <div class="footer-sub">
+        A LITTLE CHRISTMAS MEMORY
+      </div>
+
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
